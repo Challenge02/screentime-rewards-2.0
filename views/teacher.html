@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Teacher</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="main-header teacher-header">
+    <h1>Teacher Page</h1>
+    <img src="/Logo.png" class="logo">
+</header>
+<h1>Teacher Page</h1>
+
+<form method="POST" action="/addreward">
+
+    <label>Student:</label><br>
+    <select name="student">
+        <option>Alex</option>
+        <option>Jamie</option>
+        <option>Sam</option>
+    </select>
+
+    <br><br>
+
+    <label>Minutes:</label><br>
+    <input type="number" name="minutes" required>
+
+    <br><br>
+
+    <label>Comment:</label><br>
+    <textarea name="comment"></textarea>
+
+    <br><br>
+
+    <button type="submit">Add Reward</button>
+
+</form>
+
+<br>
+<a href="/">Back</a>
+
+</body>
+</html>
