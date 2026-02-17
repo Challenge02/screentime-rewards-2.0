@@ -3,7 +3,7 @@ const path = require("path"); //helps top find files in the project
 const sqlite3 = require("sqlite3").verbose(); //loads sqlite
 
 const app = express(); //creates the express application
-const PORT = 3000; //This is where the browser connects to the server
+const PORT = process.env.PORT || 3000; //This is where the browser connects to the server
 
 app.use(express.urlencoded({ extended: true })); //this allows express to reas the html form data, if it didn't have this the req.body would be empty
 
