@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Parent</title> <!-- The title is set to "Parent" to indicate that this page is for parents to view their child's rewards. -->
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body class="parent-page"> <!-- A class is added to the body for styling purposes. -->
+
+<header>
+    <img src="/logo.png" alt="Logo" width="100">
+    <h1>Parent Page</h1> <!-- A heading is added to indicate that this is the parent page. -->
+</header> 
+
+<div class="container">
+<form method="GET" action="/parent"> <!-- The form uses the GET method to send the student's name to the "/parent" route, which will display the rewards for their child. -->
+
+    <label>Select student:</label><br>
+
+    <select name="student">
+        <option>Alex</option>
+        <option>Jamie</option>
+        <option>Sam</option>
+    </select>
+
+    <br><br>
+
+    <button type="submit">View Rewards</button> <!-- A submit button is added to allow parents to send the form and view the rewards for their child. -->
+
+</form>
+
+<br>
+<a href="/">Back</a>
+</div>
+</body>
+</html>
+

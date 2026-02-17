@@ -1,0 +1,131 @@
+/*Shared styles*/
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+
+    background-image: url("/background.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+
+h1 {
+    margin-top: 30px;
+}
+
+.container {
+    background: white;
+    width: 70%;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px #00000018;
+}
+
+a {
+    text-decoration: none;
+    color: #221f1f;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+input, textarea, select {
+    padding: 8px;
+    width: 200px;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+/* Logo */
+header img {
+    height: 60px;
+    width: auto;
+}
+
+/* Title centered using flex */
+header h1 {
+    flex: 1;
+    text-align: center;
+    margin: 0;
+}
+
+/* Invisible spacer to balance logo */
+header::after {
+    content: "";
+    width: 60px;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+
+.menu-box {
+    display: block;
+    width: 150px;
+    padding: 25px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px #00000050;
+    text-align: center;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+
+/*Index page*/
+
+.home-page {
+    background: white;
+}
+
+
+
+/*Teacher page*/
+
+.teacher-page {
+    background: white;
+}
+
+.teacher-page button {
+    background: #159415;
+    color: white;
+}
+
+/*Student page*/
+
+.student-page {
+    background: white;
+}
+
+.student-page button {
+    background: #3d63c4;
+    color: white;
+}
+
+/*Parent page*/
+
+.parent-page {
+    background: white;
+}
+
+.parent-page button {
+    background: #df8908;
+    color: white;
+}
